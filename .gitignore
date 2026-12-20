@@ -1,0 +1,6 @@
+*.class
+*.db
+.vscode/
+.idea/
+bin/
+out/
