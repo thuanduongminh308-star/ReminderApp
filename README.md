@@ -27,6 +27,6 @@
 
 ## Cách chạy ứng dụng
 1. Mở thư mục `ReminderApp` bằng **Visual Studio Code** (hoặc IDE Java đã cấu hình sẵn **JavaFX SDK** và **SQLite JDBC**).
-2. Mở file `src/Main.java` và bấm **Run**.
+2. Mở file `Main.java` và bấm **Run**.
 3. File cơ sở dữ liệu `reminder.db` sẽ tự động được tạo ở lần chạy đầu tiên nếu chưa có.
 ```[cite: 2, 3, 4, 6, 8, 9, 10, 11]
